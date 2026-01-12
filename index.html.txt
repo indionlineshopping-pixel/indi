@@ -1,0 +1,352 @@
+<!-- indi-shop/base-head.txt -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ïndi Online Shopping</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--#include virtual="base-head.txt" -->
+</head>
+<body>
+<header class="top-bar">
+  <div class="container flex-between">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Ïndi"></a>
+    <nav class="desktop-nav">
+      <ul class="flex">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <i class="fas fa-search search-toggle"></i>
+      <a href="#" class="cart-icon"><i class="fas fa-shopping-cart"></i><span class="count">0</span></a>
+      <i class="fas fa-bars mobile-menu-toggle"></i>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Search -->
+<div class="mobile-search container">
+  <input type="text" id="mobileSearch" placeholder="Search products…">
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Biggest Sale of the Year – Up to 50 % Off!</h1>
+    <p>Quality products delivered across Sri Lanka. Cash on delivery available.</p>
+    <a href="#featured" class="btn primary">Shop Now</a>
+  </div>
+</section>
+
+<!-- Featured -->
+<section id="featured" class="container section">
+  <h2>Featured Products</h2>
+  <div class="product-grid" id="featuredGrid"></div>
+</section>
+
+<!-- Best Seller -->
+<section class="bg-light section">
+  <div class="container">
+    <h2>Best Sellers</h2>
+    <div class="product-grid" id="bestGrid"></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>Ïndi Online Shopping</h3>
+      <p>Affordable quality, island-wide delivery.</p>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: support@indionline.lk</p>
+      <p>Hotline: 077 123 4567</p>
+    </div>
+  </div>
+  <div class="footer-bar">© <span id="year"></span> Ïndi Online Shopping. All rights reserved.</div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en"><head> <!--#include virtual="base-head.txt" --> </head>
+<body>
+<header class="top-bar"> …same nav as index… </header>
+
+<section class="page-header"><h1>Shop All</h1></section>
+
+<section class="container section">
+  <div class="filters">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option>Electronics</option>
+      <option>Fashion</option>
+      <option>Home</option>
+    </select>
+    <input type="text" id="shopSearch" placeholder="Search…">
+  </div>
+
+  <div class="product-grid" id="shopGrid"></div>
+</section>
+
+<footer> …same footer… </footer>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body></html>
+
+…head identical…
+<body>
+<header> …nav… </header>
+<section class="page-header"><h1>About Ïndi</h1></section>
+<section class="container section">
+  <p>
+    Welcome to <strong>Ïndi Online Shopping</strong>, the Sri Lankan store that puts quality and affordability first.
+    From trending electronics to everyday fashion, we source reliable products so you can shop with confidence.
+  </p>
+  <p>
+    Our mission is simple: <em>great value, honest service, island-wide delivery.</em>
+    Every order is packed with care and shipped quickly, because we know how exciting it is to receive your purchase.
+  </p>
+  <p>
+    Thank you for supporting a home-grown business. We’re available 7 days a week via chat, email or phone,
+    and we can’t wait to give you the Ïndi experience.
+  </p>
+</section>
+<footer> … </footer>
+<script src="js/main.js"></script>
+</body></html>
+
+…head…
+<body>
+<header> …nav… </header>
+<section class="page-header"><h1>Contact Us</h1></section>
+
+<section class="container section contact-wrap">
+  <div class="contact-info">
+    <h2>Get in Touch</h2>
+    <p><i class="fas fa-envelope"></i> support@indionline.lk</p>
+    <p><i class="fas fa-phone"></i> 077 123 4567 (8 am – 8 pm)</p>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <form class="contact-form" onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="5" placeholder="Message" required></textarea>
+    <button class="btn primary">Send Message</button>
+  </form>
+</section>
+
+<footer> … </footer>
+<script>
+function sendMessage(e){
+  e.preventDefault();
+  alert("Thank you! We'll reply within 24 hours.");
+  e.target.reset();
+}
+</script>
+<script src="js/main.js"></script>
+</body></html>
+
+…head…
+<body>
+<header> …nav… </header>
+<section class="page-header"><h1>Privacy Policy</h1></section>
+
+<section class="container section policy">
+  <h2>1. Information We Collect</h2>
+  <p>When you place an order or create an account we collect your name, delivery address, phone number and email.</p>
+
+  <h2>2. How We Use It</h2>
+  <p>We use your data to process orders, arrange delivery, send order updates and improve our service. We never sell your information.</p>
+
+  <h2>3. Cookies</h2>
+  <p>Our website uses cookies to keep items in your cart and to understand how visitors use the site. You can disable cookies in your browser, but some features may not work.</p>
+
+  <h2>4. Data Protection</h2>
+  <p>Your information is stored on secure servers and accessed only by authorized personnel. Payment pages are SSL-encrypted (even though live payments are not activated yet).</p>
+
+  <h2>5. Your Rights</h2>
+  <p>You may request a copy of the data we hold about you or ask us to delete it by emailing support@indionline.lk.</p>
+
+  <p><em>Last updated: January 2026</em></p>
+</section>
+
+<footer> … </footer>
+<script src="js/main.js"></script>
+</body></html>
+
+:root{
+  --primary:#ff6b6b;
+  --secondary:#f7f7f7;
+  --text:#333;
+  --light:#fff;
+  --shadow:0 2px 8px rgba(0,0,0,.08);
+  --radius:6px;
+  --max-width:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Poppins',sans-serif;color:var(--text);}
+body{background:var(--light);line-height:1.6;}
+img{max-width:100%;display:block;}
+a{text-decoration:none;}
+.container{max-width:var(--max-width);margin:auto;padding:0 1rem;}
+.flex{display:flex;align-items:center;}
+.flex-between{display:flex;align-items:center;justify-content:space-between;}
+.btn{padding:.6rem 1.4rem;border-radius:var(--radius);display:inline-block;font-weight:600;transition:.3s;}
+.btn.primary{background:var(--primary);color:var(--light);}
+.btn.primary:hover{background:#ff5252;}
+.section{padding:3rem 0;}
+.bg-light{background:var(--secondary);}
+
+/* header */
+.top-bar{background:var(--light);box-shadow:var(--shadow);position:sticky;top:0;z-index:999;}
+.logo img{height:42px;}
+.desktop-nav ul{gap:2rem;}
+.desktop-nav a{font-weight:500;}
+.icons{display:flex;gap:1.2rem;font-size:1.2rem;cursor:pointer;}
+.cart-icon{position:relative;}
+.cart-icon .count{position:absolute;top:-6px;right:-8px;background:var(--primary);color:#fff;border-radius:50%;font-size:.7rem;padding:2px 6px;}
+
+/* hero */
+.hero{background:url('../images/hero.jpg') center/cover no-repeat;height:60vh;display:flex;align-items:center;color:#fff;text-align:center;}
+.hero-text{max-width:600px;margin:auto;padding:1rem;}
+.hero h1{font-size:2.4rem;margin-bottom:1rem;}
+
+/* products */
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;}
+.card{background:var(--light);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;}
+.card img{height:200px;object-fit:cover;}
+.card-body{padding:1rem;display:flex;flex-direction:column;flex:1;}
+.card-title{font-size:1.05rem;margin-bottom:.5rem;}
+.card-price{font-weight:600;color:var(--primary);margin-bottom:.8rem;}
+.card-footer{margin-top:auto;}
+.discount{background:#ffe0e0;color:#d63031;font-size:.75rem;padding:2px 6px;border-radius:3px;margin-left:.5rem;}
+
+/* filters */
+.filters{display:flex;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+.filters select,.filters input{flex:1;min-width:200px;padding:.6rem;border:1px solid #ddd;border-radius:var(--radius);}
+
+/* contact */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+.contact-info p{margin-bottom:1rem;}
+.contact-form{display:flex;flex-direction:column;gap:1rem;}
+.contact-form input,.contact-form textarea{width:100%;padding:.7rem;border:1px solid #ddd;border-radius:var(--radius);}
+.social a{margin-right:.8rem;font-size:1.3rem;color:var(--primary);}
+
+/* footer */
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;margin-bottom:1.5rem;}
+.footer-bar{text-align:center;padding:1rem 0;border-top:1px solid #e2e2e2;font-size:.9rem;}
+
+/* page header */
+.page-header{background:var(--secondary);padding:2.5rem 0;text-align:center;}
+
+@media (max-width:768px){
+  .desktop-nav{display:none;}
+  .hero h1{font-size:1.8rem;}
+  .contact-wrap{grid-template-columns:1fr;}
+  .filters{flex-direction:column;}
+}
+
+const products = [
+  {id:1, name:"Wireless Earbuds", price:2900, category:"Electronics", discount:25, img:"images/products/1.jpg", featured:true, bestseller:true},
+  {id:2, name:"Cotton T-Shirt", price:1200, category:"Fashion", discount:0,  img:"images/products/2.jpg", featured:true, bestseller:false},
+  {id:3, name:"Smart Watch", price:8500, category:"Electronics", discount:15, img:"images/products/3.jpg", featured:true, bestseller:true},
+  {id:4, name:"Ceramic Mug Set", price:990, category:"Home", discount:10, img:"images/products/4.jpg", featured:false,bestseller:true},
+  {id:5, name:"Power Bank 20 000 mAh", price:3200, category:"Electronics", discount:0, img:"images/products/5.jpg", featured:false,bestseller:false},
+  {id:6, name:"Summer Dress", price:2200, category:"Fashion", discount:20, img:"images/products/6.jpg", featured:true, bestseller:false},
+];
+
+let cart = JSON.parse(localStorage.getItem('indiCart')) || [];
+document.querySelector('.cart-icon .count').textContent = cart.length;
+
+function saveCart(){ localStorage.setItem('indiCart', JSON.stringify(cart)); }
+
+function addToCart(id){
+  if(cart.find(x=>x==id)){ alert("Already in cart"); return;}
+  cart.push(id); saveCart();
+  document.querySelector('.cart-icon .count').textContent = cart.length;
+  alert("Added to cart!");
+}
+
+function renderGrid(targetId, list){
+  const grid = document.getElementById(targetId);
+  if(!grid) return;
+  grid.innerHTML = list.map(p=>`
+    <div class="card">
+      <img src="${p.img}" alt="${p.name}">
+      <div class="card-body">
+        <h3 class="card-title">${p.name}</h3>
+        <div class="card-price">LKR ${p.price} ${p.discount?`<span class="discount">-${p.discount}%</span>`:''}</div>
+        <p class="card-desc">High-quality item with 7-day return policy.</p>
+        <button class="btn primary card-footer" onclick="addToCart(${p.id})">Add to Cart</button>
+      </div>
+    </div>`).join('');
+}
+
+// ----- page specific -----
+if(document.getElementById('featuredGrid'))
+  renderGrid('featuredGrid', products.filter(p=>p.featured));
+if(document.getElementById('bestGrid'))
+  renderGrid('bestGrid', products.filter(p=>p.bestseller));
+if(document.getElementById('shopGrid'))
+  renderGrid('shopGrid', products);
+
+// ----- search -----
+function liveSearch(){
+  const val = this.value.toLowerCase();
+  const filtered = products.filter(p=> p.name.toLowerCase().includes(val));
+  renderGrid('shopGrid', filtered);
+}
+const shopSearch = document.getElementById('shopSearch');
+if(shopSearch) shopSearch.addEventListener('keyup', liveSearch);
+const mobileSearch = document.getElementById('mobileSearch');
+if(mobileSearch) mobileSearch.addEventListener('keyup', liveSearch);
+
+// ----- category filter -----
+document.getElementById('categoryFilter')?.addEventListener('change', e=>{
+  const cat = e.target.value;
+  const filtered = cat==='all' ? products : products.filter(p=>p.category===cat);
+  renderGrid('shopGrid', filtered);
+});
+
+// ----- year -----
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ----- mobile menu (basic toggle) -----
+document.querySelector('.mobile-menu-toggle')?.addEventListener('click',()=>{
+  alert("Mobile menu coming soon – for now use the links.");
+});
+
